@@ -5,6 +5,16 @@
 
 JamTaba can be used as a **standalone** software, **VST** *(Windows)* or **AU** *(Mac OSX)* plugin. Using the standalone version you can use your camera, audio and MIDI devices and load VST/AU plugins inside JamTaba (JamTaba standalone is a VST/AU host). Using the VST/AU plugin you can use JamTaba in your preferred DAW and send your audio/video to JamTaba, and Jamtaba will stream these contents to *ninjam servers*. Off course JamTaba will receive and play the other musicians audio/video streams, so you can play with others and have some fun playing online!
 
+## Licensing
+
+The original JamTaba code is made available under the MIT License, subject to the scope and exclusions described below.
+
+This repository also contains or depends on third-party software components. These components are NOT relicensed under the JamTaba MIT License. Each remains subject to its own original license terms and copyright notices.
+
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the current inventory of identified third-party components and their licensing information.
+
+The VST SDK and certain precompiled dependencies are obtained separately and are not included in this repository.
+
 ## User Manual
 More information and User's manual are here : https://github.com/elieserdejesus/JamTaba/wiki      
 
