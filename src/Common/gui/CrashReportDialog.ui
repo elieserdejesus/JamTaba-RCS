@@ -49,7 +49,7 @@
    <item>
     <widget class="QLabel" name="labelCrashReportMessage">
      <property name="text">
-      <string notr="true">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Please &lt;span style=&quot; font-weight:600;&quot;&gt;send&lt;/span&gt; the crash report  below to &lt;span style=&quot; font-weight:600;&quot;&gt;elieserdejesus@gmail.com&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+      <string notr="true">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Please &lt;span style=&quot; font-weight:600;&quot;&gt;send&lt;/span&gt; the crash report  below to &lt;span style=&quot; font-weight:600;&quot;&gt;&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
      </property>
      <property name="scaledContents">
       <bool>false</bool>
